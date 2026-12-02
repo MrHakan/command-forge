@@ -4,7 +4,17 @@
 [![Downloads](https://img.shields.io/github/downloads/MrHakan/command-forge/total?style=for-the-badge&logo=github&label=downloads&color=62b132)](https://github.com/MrHakan/command-forge/releases)
 [![Latest release](https://img.shields.io/github/v/release/MrHakan/command-forge?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/command-forge/releases/latest)
 
-**Download:** Windows x64 builds are on the [Releases](https://github.com/MrHakan/command-forge/releases) page. Unzip and start `CommandForge.exe`; no .NET installation is needed. Requires Prism Launcher with a Minecraft account; live editing requires Java Edition 26.2.
+## Download
+
+Get `CommandForge-win-x64.zip` (~46 MB) from the [latest release](https://github.com/MrHakan/command-forge/releases/latest) (v0.5.0).
+
+1. Unzip it anywhere and run `CommandForge.exe`. Keep the `docs` and `artifacts` folders next to the exe (they hold the release catalog and the live-bridge mod).
+2. No .NET installation is needed; the exe is self-contained.
+3. Optional: check the SHA-256 listed in the release notes with `Get-FileHash .\CommandForge-win-x64.zip`.
+
+**Requirements:** Windows 10/11 x64 and [Prism Launcher](https://prismlauncher.org) with a Minecraft account.
+Live editing needs Java Edition 26.2; the app creates and manages its own `universal-editor-26.2` Prism instance.
+The exe is not code-signed, so Windows SmartScreen may warn on first start.
 
 License: GPL-3.0 (see `LICENSE` and `THIRD-PARTY-NOTICES.md`). Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
 
