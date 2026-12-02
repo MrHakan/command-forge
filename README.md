@@ -1,6 +1,9 @@
 <img width="1024" height="1024" alt="reference-app-icon-1024" src="https://github.com/user-attachments/assets/2548d9f6-e61f-432f-b710-1a1935b1ebcf" />
 # Command Forge
 
+[![Downloads](https://img.shields.io/github/downloads/MrHakan/command-forge/total?style=for-the-badge&logo=github&label=downloads&color=62b132)](https://github.com/MrHakan/command-forge/releases)
+[![Latest release](https://img.shields.io/github/v/release/MrHakan/command-forge?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/command-forge/releases/latest)
+
 **Download:** Windows x64 builds are on the [Releases](https://github.com/MrHakan/command-forge/releases) page. Unzip and start `CommandForge.exe`; no .NET installation is needed. Requires Prism Launcher with a Minecraft account; live editing requires Java Edition 26.2.
 
 License: GPL-3.0 (see `LICENSE` and `THIRD-PARTY-NOTICES.md`). Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
